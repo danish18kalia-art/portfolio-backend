@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alice Example",
+      "email": "alice@example.com",
+      "role": "Developer"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Portfolio Site",
+      "description": "Personal portfolio"
+    }
+  ],
+  "services": [
+    {
+      "id": "s1",
+      "name": "Web Development",
+      "description": "Frontend & Backend"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "c1",
+      "name": "Bob Contact",
+      "email": "bob@example.com",
+      "message": "Hi"
+    }
+  ]
+}
